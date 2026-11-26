@@ -1,0 +1,129 @@
+<div class="preloader">
+</div>
+
+<nav class="navbar navbar-expand-lg nav-scroll position-fixed w-100 bg-white">
+    <div class="container px-0">
+        <!-- Logo -->
+        <div class="logo-wrapper navbar-brand valign mx-auto">
+            <div class="logo text-center">
+                <!-- <img src="images/logo-light.png" class="logo-img" alt=""> -->
+                <a href="/" class="text-reset text-handwriting fs-28 text-decoration-none fs-24">
+                    <span class="mb-0 fs-42 fw-normal px-1">Violet</span> & 
+                    <span class="mb-0 fs-42 fw-normal px-1">Onaivi</span>
+                </a>
+                <span class="mb-0 logo-text">01 April 2023</span>
+            </div>
+        </div>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="true" aria-label="Toggle navigation" onclick="toggleMenu()"> <span class="icon-bar"><i class='bx bx-menu fs-24'></i></span> </button>
+        <!-- Navbar links -->
+        <div class="navbar-collapse collapse py-4" id="navbarSupportedContent">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+                <!-- <li class="nav-item"><a class="nav-link active" href="#">Couple</a></li> -->
+                <li class="nav-item"><a class="nav-link" onclick="showAjax('', 'our_story.html', 'our_page')">Our Story</a></li>
+                <li class="nav-item"><a class="nav-link" onclick="showAjax('', 'vendors.html', 'our_page')">Vendors</a></li>
+                <li class="nav-item"><a class="nav-link" onclick="showAjax('', 'location.html', 'our_page')">When & Where</a></li>
+                <li class="nav-item"><a class="nav-link" onclick="showAjax('', 'our_memories.html', 'our_page')">Gallery</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="light-overlay text-dark pb-footer">
+    <div class="row mx-0 h-100 py-2">
+
+        <div class="col-12 pt-4 my-auto flex-md-column align-items-center my-auto">
+            <h3 class="w-100 mt-4 text-center text-header px-4 text-gold ls-2 ">
+                Our Story
+                <div class="header-prop w-100 mt-3"></div>
+            </h3>
+        </div>
+
+        <div class="col-12 pt-5 px-4 my-auto flex-md-column align-items-center my-auto">
+            <div class="card w-100">
+                <div class="accordion" id="accordionExample">
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                          Accordion Item #1
+                        </button>
+                      </h2>
+                      <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                          <strong>This is the first item's accordion body.</strong> It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It's also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                          Accordion Item #2
+                        </button>
+                      </h2>
+                      <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                          <strong>This is the second item's accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It's also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                        </div>
+                      </div>
+                    </div>
+                    <div class="accordion-item">
+                      <h2 class="accordion-header" id="headingThree">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                          Accordion Item #3
+                        </button>
+                      </h2>
+                      <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                          <strong>This is the third item's accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It's also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                        </div>
+                      </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card w-100 mt-4">
+                <img src="/img/story/save_the_date.png" class="card-img-top">
+            </div>
+
+            <div class="row mx-0 col-12 px-0 navmenu justify-content-around border-top box-shadow-lg">
+                <div class="col-2 d-flex justify-content-center">
+                    <a class="text-violet d-flex flex-column" href="/">
+                        <i class='bx bx-home-smile fs-20'></i>
+                        <span class="d-block fs-10">Home</span>
+                    </a>
+                </div>
+                <div class="col-2 d-flex justify-content-center">
+                    <a class="text-violet d-flex flex-column"  onclick="showAjax('', 'our_story.html', 'our_page')">
+                        <i class='bx bx-detail fs-20'></i>
+                        <span class="d-block fs-10">Story</span>
+                    </a>
+                </div>
+                <div class="col-2 d-flex justify-content-center">
+                    <a class="text-violet d-flex flex-column" onclick="showAjax('', 'our_memories.html', 'our_page')">
+                        <i class='bx bx-images fs-20'></i>
+                        <span class="d-block fs-10">Memories</span>
+                    </a>
+                </div>
+                <div class="col-2 d-flex justify-content-center">
+                    <a class="text-violet d-flex flex-column" onclick="showAjax('', 'vendors.html', 'our_page')">
+                        <i class='bx bxs-shopping-bags fs-20'></i>
+                        <span class="d-block fs-10">Vendors</span>
+                    </a>
+                </div>
+                <div class="col-2 d-flex justify-content-center">
+                    <a class="text-violet d-flex flex-column" onclick="showAjax('', 'location.html', 'our_page')">
+                        <i class='bx bx-trip fs-20'></i>
+                        <span class="d-block fs-10">Locations</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+    setTimeout(pageLoader, 2000);
+</script>
+<script src="assets/lightbox2-2.11.4/dist/js/lightbox-plus-jquery.min.js"></script>

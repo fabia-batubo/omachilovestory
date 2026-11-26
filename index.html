@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/viona_light.png">
+    <title>ViOna23</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="assets/lightbox2-2.11.4/dist/css/lightbox.min.css">
+    <link rel="stylesheet" href="css/viona.css">
+</head>
+
+<body class="main" id="our_page">
+    <div class="preloader">
+    </div>
+
+    <div class="dark-overlay p-4 d-none">
+        <div class="row mx-0 h-100 py-2">
+
+            <div class="col-md-auto py-5 my-auto flex-md-column align-items-center my-auto">
+                <div class="d-flex justify-content-center "><img src="./img/viona_light.png" class="w-75"></div>
+                <div class="text-uppercase w-100 text-white mt-4 text-center ls-2">  <span>1 April, 2023 - Port Harcourt</span></div>
+            </div>
+
+            <div class="col-lg-6 row mx-0 flex-row flex-md-column my-auto">
+                <div class="col-lg-3 bg-violet col-10 mb-2 mx-auto rounded-sm text-white flex-column countdown-period p-3 p-lg-5"> <span class="text-uppercase d-inline-flex">Days</span> <span class="fw-bold" id="days">0</span></div>
+                <div class="col-lg-3 bg-violet col-10 mb-2 mx-auto rounded-sm text-white flex-column countdown-period p-3 p-lg-5"> <span class="text-uppercase d-inline-flex">Hours</span> <span class="fw-bold" id="hours">0</span></div>
+                <div class="col-lg-3 bg-violet col-10 mb-2 mx-auto rounded-sm text-white flex-column countdown-period p-3 p-lg-5"> <span class="text-uppercase d-inline-flex">Minutes</span> <span class="fw-bold" id="minutes">0</span></div>
+                <div class="col-lg-3 bg-violet col-10 mb-2 mx-auto rounded-sm text-white flex-column countdown-period p-3 p-lg-5"> <span class="text-uppercase d-inline-flex">Seconds</span> <span class="fw-bold" id="seconds">0</span></div>
+            </div>
+
+            <div class="col-lg-6 mx-auto col-10">
+                <a class="btn btn-primary w-100 p-4 fw-bold text-uppercase d-flex align-items-center justify-content-center" onclick="showAjax('', 'our_story.html', 'our_page')">Take a Tour <i class='bx bxs-chevron-right-circle ps-1'></i></a>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="light-overlay text-dark pb-footer">
+        <div class="row mx-0 h-100 py-2">
+    
+            <div class="col-12 pt-4 my-auto flex-md-column align-items-center my-auto">
+                <h3 class="w-100 mt-4 text-center text-header px-4 text-gold ls-2 ">
+                    Programme of Activities
+                    <div class="header-prop w-100 mt-3"></div>
+                </h3>
+            </div>
+    
+            <div class="col-12 pt-5 px-4 my-auto flex-md-column align-items-center my-auto">
+                <div class="card w-100">
+                    <div class="accordion" id="accordionExample">
+                        <div class="accordion-item">
+                          <h2 class="accordion-header" id="headingOne">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#officiatingMinisters" aria-expanded="true" aria-controls="officiatingMinisters">
+                              Officiating Ministers
+                            </button>
+                          </h2>
+                          <div id="officiatingMinisters" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                              <ul class="lh-3">
+                                <li>Rev. Evangellist Abeke</li>
+                                <li>Rev. Timothy Manya</li>
+                                <li>Rev. Uboroye Aselemi</li>
+                                <li>Most Rev. Dr. Benebo Fubara-Manuel</li>
+                                <li>Dns. Telema George</li>
+                                <li>Bro. Kayode Agboola</li>
+                              </ul>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="accordion-item">
+                          <h2 class="accordion-header" id="headingTwo">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ceremonyOrder" aria-expanded="false" aria-controls="ceremonyOrder">
+                              Order of Ceremony
+                            </button>
+                          </h2>
+                          <div id="ceremonyOrder" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                            <div class="accordion-body py-5">
+                              <ul class="lh-3">
+                                <li>Procession - Bride/Bridal Train</li>
+                                <li>Invocation Prayer - Rev. T. Manya</li>
+                                <li>Greetings and  Recognition - Bro. K. Agboola</li>
+                                <li  data-bs-toggle="collapse" data-bs-target="#hmyn1">Hymn Singing: Praise to the Lord, The Almighty BH 6 - Rev. T. Manya</li>
+                                <li>Exhortation, Charge and Declaration - Rev. T. Manya</li>
+                                <li>Joining and Blessing - Rev. E. Abeke</li>
+                                <li>Prayer for the Couple - Most Rev. Dr. Fubara-Manuel</li>
+                                <li>Hymn Singing: God Give Us Christian Homes BH 377 - Rev. T. Manya</li>
+                                <li>Scripture Reading - Dns. T. George</li>
+                                <li>Choir Ministration - Gracious Voices</li>
+                                <li>Sermon - Rev. U. Aselemi</li>
+                                <li>Signing of the Marriage Register - Rev. E. Abeke</li>
+                                <li>Thanksgiving Offering - Dns T. George</li>
+                                <li>Announcement - Bro. K. Agboola</li>
+                                <li>Closing Prayer and Benediction - Rev. E. Abeke</li>
+                                <li>Recession - Couple</li>
+                              </ul>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="accordion-item">
+                          <h2 class="accordion-header" id="headingThree">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hmyn1" aria-expanded="false" aria-controls="hmyn1">
+                              Hymn 1 - Praise to the Lord, the Almighty God
+                            </button>
+                          </h2>
+                          <div id="hmyn1" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                            <div class="accordion-body py-5">
+                            
+                                <ol class="lh-lg">
+                                    <li>
+                                        <p>
+                                            Praise to the Lord the almighty, <br> The King of creation <br>
+                                            O my soul, praise Him <br> For He is thy health and salvation <br>
+                                            All ye who hear, <br> Now to His temple draw near; <br>
+                                            Join me in glad adoration! <br>
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <p>
+                                            Praise to the Lord <br>
+                                            who o'er all things so wondrously reigneth <br>
+                                            Shelters thee under His wings, <br>
+                                            Yea, so gently sustaineth <br>
+                                            Has thou not seen <br>
+                                            How thy desires o'er have been <br>
+                                            Granted in what He ordaineth? <br>
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <p>
+                                            Praise to the Lord, <br>
+                                            Who doth prosper thy work and defend thee <br>
+                                            Surely His goodness and mercy <br>
+                                            Here daily attend thee <br>
+                                            Ponder anew what the almighty can do <br>
+                                            If with His love He befriend thee <br>
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <p>
+                                            Praise to the Lord, <br>
+                                            O let all that is in me adore Him! <br>
+                                            All that hath life and breath, <br>
+                                            Come now with praises before Him <br>
+                                            Let the amen sound <br>
+                                            From His people again <br>
+                                            Gladly for aye we adore Him, <br>
+                                            Amen
+                                        </p>
+                                    </li>
+                                </ol>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="accordion-item">
+                          <h2 class="accordion-header" id="headingFour">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#declaration" aria-expanded="false" aria-controls="declaration">
+                              Exhortation, Charge & Declaration
+                            </button>
+                          </h2>
+                          <div id="declaration" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                            <div class="accordion-body lh-lg p-4 py-5 text-justify">
+                            
+                                <p>
+                                    Dearly Beloved, we are gathered here in the sight of God and in the presence of this congregation, to witness the joining together of this man and woman in holy matrimony, which is an honourable estate, instituted by God himself, signifying unto us the mystical union that is between Christ and His presence, and first miracle that He wrought in Cana of Galilee and is commanded in Holy Bible to be honourableamong all men, and therefore, is not by any to be enterprised, not taken in hand unadversedly, lightly or wantonly; but reverently, discreetly, soberly, and in fear of God, duly considering the causes for which matrimony was ordained.
+                                </p>
+
+                                <p>
+                                    First, it was ordained for the mutual society, help and comfort that one ought to have for the other, both in prosperity and diversity. 
+                                </p>
+
+                                <p>
+                                    Secondly, it was ordained for the natural instinct and affection, implanted by God, should be allowed and directed aright, that those who are called of God to this Holy estate should continue there in pureness of living.
+                                </p>
+                                    
+                                <p>
+                                    Thirdly, it was ordained for the increase of mankind according to the will of God and that children might be brought up in fear and nurture of the lord and to the praise of His Holy name into this Holy estate. These two persons present come now to be joined, therefore, if any man can show just cause why they may not be lawfully joined together, let him speak or else hereafter forever hold his peace. (Speaking unto the persons that shall be married, the Priest shall say): I require and charge you both, as you will answer at the dreadful Day of Judgment, when the secrets of all hearts shall be disclosed, that if either of you knows any impediment why you may not be lawfully joined together in matrimony, you do now confess it. For be well assured, so many as we are coupled together otherwise than God word are not indeed together by God neither is the matrimony lawful.
+                                </p>
+                                
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="accordion-item">
+                          <h2 class="accordion-header" id="headingFive">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hymn2" aria-expanded="false" aria-controls="hymn2">
+                              Hymn 2 - God give us christian homes
+                            </button>
+                          </h2>
+                          <div id="hymn2" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                            <div class="accordion-body lh-lg p-4 py-5">
+                            
+                                <ol class="lh-lg">
+                                    <li>
+                                        <p>
+                                            God, give us christian homes! <br>
+                                            Homes where the Bible is loved and taught, <br>
+                                            Homes where the master's will is sought, <br>
+                                            Homes crowned with beauty thy love hathwrought; <br>
+                                            God, give us christian homes; <br>
+                                            God, give us christian homes! <br>
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <p>
+                                            God, give us christian homes! <br>
+                                            Homes where the Father is true and strong, <br>
+                                            Homes that are free from the blight of wrong <br>
+                                            Homes that are joyous with love and song; <br>
+                                            God, give us christian homes; <br>
+                                            God, give us christian homes! <br>
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <p>
+                                            God, give us christian homes <br>
+                                            Homes where the mother, in queenly quest, <br>
+                                            Strives to show others thy way is best, <br>
+                                            Homes where the Lord is an honored guest; <br>
+                                            God, give us christian homes; <br>
+                                            God, give us christian homes! <br>
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <p>
+                                            God, give us christian homes! <br>
+                                            Homes where the children are led to know <br>
+                                            Christ in his beauty who loves them so, <br>
+                                            Homes where the altar fires burn and glow; <br>
+                                            God, give us christian homes <br>
+                                            God, give us christian homes! <br>
+                                        </p>
+                                    </li>
+                                </ol>
+                                
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="accordion-item">
+                          <h2 class="accordion-header" id="headingSix">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#photography" aria-expanded="false" aria-controls="photography">
+                              Order of Photography
+                            </button>
+                          </h2>
+                          <div id="photography" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                            <div class="accordion-body lh-lg p-4 py-5">
+                            
+                                <ul class="lh-3">
+                                    <li>Bride Alone</li>
+                                    <li>Groom Alone</li>
+                                    <li>Couple Alone</li>
+                                    <li>Couple with Bridal Train</li>
+                                    <li>Bride and Asoebi Ladies</li>
+                                    <li>Groom with Agbada men</li>
+                                    <li>Couple with Bride's Parents</li>
+                                    <li>Couple with Groom's Parents</li>
+                                    <li>Couple with Both Parents</li>
+                                    <li>Couple with Bride's Family</li>
+                                    <li>Couple with Groom's Family</li>
+                                    <li>Couple with Bride's Friends</li>
+                                    <li>Couple with Groom's Friends</li>
+                                    <li>Couple with TDGBC Members</li>
+                                    <li>Couple with TDGBC Youths Fellowship</li>
+                                    <li>Couple with TDGBC WMU</li>
+                                    <li>Couple with TDGBC MMU</li>
+                                    <li>Couple with Blessed House Fellowship</li>
+                                    <li>Couple with Cream Damsels</li>
+                                    <li>Couple with Members of City Church Lagos</li>
+                                    <li>Couple with Staff of Investment One</li>
+                                    <li>Couple with Staff of 9Mobile</li>
+                                    <li>Couple with Staff of Paul Osaji and Co.</li>
+                                  </ul>
+                                
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="accordion-item">
+                          <h2 class="accordion-header" id="headingSeven">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#reception" aria-expanded="false" aria-controls="reception">
+                              Reception
+                            </button>
+                          </h2>
+                          <div id="reception" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                            <div class="accordion-body lh-lg p-4 py-5">
+                            
+                                <ul class="lh-3">
+                                    <li>Arrival of Guests</li>
+                                    <li>Introduction</li>
+                                    <li>Entrance of the Parents of the Couple Together(escorted by family meembers)</li>
+                                    <li>Entrance of the Couple</li>
+                                    <li>Opening Prayer - Mr Kamilu Omokide</li>
+                                    <li>Chairman's Remark</li>
+                                    <li>Speeches/Best Wishes from Family, Friends and Guests - Becky, Kene, Kaydee, Uncle P, Isaac</li>
+                                    <li>Cutting of the Cake</li>
+                                    <li>Toast to the Couple - Lokrit</li>
+                                    <li>First Dance</li>
+                                    <li>Dance with Both Families</li>
+                                    <li>Dance with Friends</li>
+                                    <li>Refreshment</li>
+                                    <li>Vote of Thanks</li>
+                                    <li>Closing Remark</li>
+                                  </ul>
+                                
+                            </div>
+                          </div>
+                        </div>
+
+                    </div>
+                </div>
+    
+                <div class="card w-100 mt-4">
+                    <img src="/img/story/save_the_date.png" class="card-img-top">
+                </div>
+    
+                <div class="row mx-0 col-12 px-0 navmenu justify-content-around border-top box-shadow-lg">
+                    <div class="col-2 d-flex justify-content-center">
+                        <a class="text-violet d-flex flex-column" href="/">
+                            <i class='bx bx-home-smile fs-20'></i>
+                            <span class="d-block fs-10">Home</span>
+                        </a>
+                    </div>
+                    <div class="col-2 d-flex justify-content-center">
+                        <a class="text-violet d-flex flex-column"  onclick="showAjax('', 'our_story.html', 'our_page')">
+                            <i class='bx bx-detail fs-20'></i>
+                            <span class="d-block fs-10">Story</span>
+                        </a>
+                    </div>
+                    <div class="col-2 d-flex justify-content-center">
+                        <a class="text-violet d-flex flex-column" onclick="showAjax('', 'our_memories.html', 'our_page')">
+                            <i class='bx bx-images fs-20'></i>
+                            <span class="d-block fs-10">Memories</span>
+                        </a>
+                    </div>
+                    <div class="col-2 d-flex justify-content-center">
+                        <a class="text-violet d-flex flex-column" onclick="showAjax('', 'vendors.html', 'our_page')">
+                            <i class='bx bxs-shopping-bags fs-20'></i>
+                            <span class="d-block fs-10">Vendors</span>
+                        </a>
+                    </div>
+                    <div class="col-2 d-flex justify-content-center">
+                        <a class="text-violet d-flex flex-column" onclick="showAjax('', 'location.html', 'our_page')">
+                            <i class='bx bx-trip fs-20'></i>
+                            <span class="d-block fs-10">Locations</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+    
+        </div>
+    
+    </div>
+
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+<script src="https://code.jquery.com/jquery-3.6.3.min.js" integrity="sha256-pvPw+upLPUjgMXY0G+8O0xUf+/Im1MZjXxxgOcBQBXU=" crossorigin="anonymous"></script>
+<script src="js/viona.js"></script>
+<script src="js/jQryfile.js"></script>
+<script>
+    setTimeout(pageLoader, 2000);
+    // showAjax('', 'our_story.html', 'our_page')
+</script>
+</html>

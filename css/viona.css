@@ -1,0 +1,342 @@
+:root {
+    --bg-primary: #530553;    
+}
+
+@keyframes example {
+    0%   {background-color: red;}
+    25%  {background-color: yellow;}
+    50%  {background-color: blue;}
+    100% {background-color: green;}
+}
+
+/* The element to apply the animation to */
+.div {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    animation-name: example;
+    animation-duration: 4s;
+}
+
+@font-face {
+    font-family: 'Poppins Light';
+    src: url(../fonts/Poppins-Light.ttf);
+}
+
+@font-face {
+    font-family: 'Poppins Medium';
+    src: url(../fonts/Poppins-Medium.ttf);
+}
+
+@font-face {
+    font-family: 'Poppins Regular';
+    src: url(../fonts/Poppins-Regular.ttf);
+}
+
+@font-face {
+    font-family: 'Destanyd Regular';
+    src: url(../fonts/destanyd.ttf);
+}
+
+@font-face {
+    font-family: 'Cardo';
+    src: url(../fonts/Cardo-Regular.ttf);
+}
+
+body {
+    min-height: 100vh;
+    width: 100vw;
+    font-family: 'poppins regular';
+}
+
+.main {
+    background-image: url(../img/IMG_3596.jpeg);
+    background-size: cover;
+    background-position: top center;
+    background-repeat: no-repeat;
+    background-color: #530553cf;
+    background-blend-mode: luminosity;
+    /* height: inherit; */
+}
+
+.dark-overlay {
+    background-color: rgba(0,0,0,0.4);
+    min-height: inherit;
+    height: auto;
+}
+
+.light-overlay {
+    background-color: rgba(252, 252, 252, 0.95);
+    min-height: inherit;
+    height: auto;
+    padding-top: 81px;
+    /* position: relative;
+    z-index: -1; */
+}
+
+.ls-2 {
+    letter-spacing: 2px;
+}
+
+.bg-violet {
+    background-color: var(--bg-primary)!important;
+}
+
+.bg-violet-dim {
+    background-color: #e2a4e2;
+}
+
+.text-violet, a.nav-link {
+    color: var(--bg-primary);
+}
+
+.text-gold, .logo {
+    color: #b08c3e!important;
+}
+
+a.nav-link {
+    text-align: center;
+    font-weight: 700;
+    /* font-size: 16px; */
+}
+
+.navbar {
+    background-color: rgba(255,255,255,0.99)!important;
+    background-image: url(../img/viona.png);
+    background-size: 25%;
+    background-position: center calc(100vh - 25%);
+    background-repeat: no-repeat;
+    padding: 0.5rem 1.4rem!important;
+}
+
+.navbar-toggler{
+    display: none!important;
+}
+
+.navbar-collapse {
+    height: calc(100vh - 48.81px);
+}
+
+.navbar-toggler:focus {
+    box-shadow: none!important;
+}
+
+.logo-text {
+    display: block;
+    margin-top: -1rem;
+    font-size: 7px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.fs-24, #days, #hours, #minutes, #seconds {
+    font-size: 24px;
+}
+
+.fs-42 {
+    font-size: 42px;
+}
+
+.fs-36 {
+    font-size: 36px;
+}
+
+.fs-28 {
+    font-size: 28px;
+}
+
+.fs-20 {
+    font-size: 20px;
+}
+
+.fs-18 {
+    font-size: 18px;
+}
+
+.fs-10 {
+    font-size: 10px;
+}
+
+.countdown-period {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px!important;
+}
+
+.border-violet {
+    border: solid 1px violet;
+}
+
+.btn-primary {
+    color: var(--bg-primary);
+    background-color: #e2a4e2;
+    border-color: #e2a4e2;
+}
+
+.btn-check:active+.btn-primary, .btn-check:checked+.btn-primary, .btn-primary.active, .btn-primary:active, .show>.btn-primary.dropdown-toggle, .btn-primary:hover, .btn-check:focus+.btn-primary, .btn-primary:focus {
+    color: #e2a4e2;
+    background-color: var(--bg-primary);
+    border-color: var(--bg-primary);
+}
+
+.btn-primary:active:focus {
+    box-shadow: 0 0 0 0.25rem #e2a4e2a0;
+}
+
+.text-handwriting {
+    font-family: 'destanyd regular';
+}
+
+.text-header {
+    font-family: 'cardo';
+}
+
+li.nav-item {
+    padding: 0.5rem 1rem!important;
+}
+
+.preloader {
+    z-index: 3000;
+    height: 100vh!important;
+    width: 100%;
+    background-image: url(../img/viona.png);
+    background-position: center;
+    background-size: 35%;
+    background-repeat: no-repeat;
+    background-color: #fff;
+}
+
+.lightbox {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    position: fixed!important;
+    top: 10%!important;
+}
+
+.lb-dataContainer {
+    display: none!important;
+}
+
+.example-image {
+    width: 100%;
+    height: 250px;
+    padding: 0.5rem;
+    object-fit: cover;
+}
+
+.header-prop {
+    background-image: url(../img/header.svg);
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 10px;
+    padding: 0.7rem;
+}
+
+.pb-footer {
+    padding-bottom: calc(5rem + 30px);
+}
+
+.lightbox .lb-image {
+    border: none!important;
+}
+
+.lb-outerContainer {
+    background-color: transparent!important;
+}
+
+.lb-cancel {
+    /* background: url(../img/viona_light.png) no-repeat; */
+    height: 100px;
+    width: 100px;
+    background-position: center;
+    background-size: 200%;
+}
+
+.text-justify {
+    text-align: justify;
+}
+
+.card-body {
+    line-height: 24px;
+}
+
+.card {
+    position: static;
+}
+
+.avatar {
+    height: 200px;
+    width: 200px;
+    object-fit: cover;
+    object-position: top;
+}
+
+.parallax {
+    /* The image used */
+    background-image: url("../img/account.jpeg");
+    min-height: 500px;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: calc(100vh - 120vh) calc(100vh - 70vh);
+    background-color: #edbfed;
+    background-blend-mode: screen;
+}
+
+.navmenu {
+    background-color: #fff;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    margin: 0;
+    height: 70px;
+    z-index: 1;
+    /* border: solid 1px red; */
+}
+
+.navmenu a {
+    position: absolute;
+    /* width: 100%; */
+    height: 100%;
+    /* border: solid 1px green!important; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none!important;
+    font-size: 30px!important;
+}
+
+.m-65 {
+    margin-bottom: 65px!important;
+}
+
+.lh-2 {
+    line-height: 2!important;
+}
+
+.lh-3 {
+    line-height: 3!important;
+}
+
+.accordion-button:not(.collapsed) {
+    color: #ffffff;
+    background-color: #674188;
+    box-shadow: inset 0 -1px 0 rgba(0,0,0,.125);
+}
+
+.accordion-button:focus {
+    z-index: 3!important;
+    border-color: #b191cd!important;
+    outline: 0;
+    box-shadow: 0 0 0 0.25rem rgb(103 65 136 / 68%)!important;
+}
+
+/* 
+.lb-next, .lb-prev {
+    opacity: 0.4;
+} */
