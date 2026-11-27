@@ -22,18 +22,18 @@
 }
 
 @font-face {
-    font-family: 'Poppins Light';
-    src: url(../fonts/Poppins-Light.ttf);
+    font-family: 'Satoshi Bold';
+    src: url(../fonts/Satoshi-Bold.otf);
 }
 
 @font-face {
-    font-family: 'Poppins Medium';
-    src: url(../fonts/Poppins-Medium.ttf);
+    font-family: 'Satoshi Medium';
+    src: url(../fonts/Satoshi-Medium.otf);
 }
 
 @font-face {
-    font-family: 'Poppins Regular';
-    src: url(../fonts/Poppins-Regular.ttf);
+    font-family: 'Satoshi Regular';
+    src: url(../fonts/Satoshi-Regular.otf);
 }
 
 @font-face {
@@ -49,7 +49,7 @@
 body {
     min-height: 100vh;
     width: 100vw;
-    font-family: 'poppins regular';
+    font-family: 'Satoshi regular';
 }
 
 .main {
@@ -273,8 +273,8 @@ li.nav-item {
 }
 
 .avatar {
-    height: 200px;
-    width: 200px;
+    height: 150px;
+    width: 150px;
     object-fit: cover;
     object-position: top;
 }

@@ -41,7 +41,7 @@ function pageLoader () {
 }
 
 function loadImages () {
-    var images = 24;
+    var images = 46;
     var thumbnail;
 
     for(var x= 1; x <= images; x++){
