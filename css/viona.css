@@ -1,5 +1,8 @@
 :root {
-    --bg-primary: #530553;    
+    /* --bg-primary: #530553; */
+    /* --bg-primary: #834e4c; */
+    --bg-primary: #800020;
+    --bg-primary-light: #ff9fb7;
 }
 
 @keyframes example {
@@ -54,8 +57,8 @@ body {
     background-size: cover;
     background-position: top center;
     background-repeat: no-repeat;
-    background-color: #530553cf;
-    background-blend-mode: luminosity;
+    background-color: #834e4c;
+    background-blend-mode: lighten;
     /* height: inherit; */
 }
 
@@ -78,15 +81,15 @@ body {
     letter-spacing: 2px;
 }
 
-.bg-violet {
+.bg-primary {
     background-color: var(--bg-primary)!important;
 }
 
-.bg-violet-dim {
-    background-color: #e2a4e2;
+.bg-primary-dim {
+    background-color: var(--bg-primary-light);
 }
 
-.text-violet, a.nav-link {
+.text-primary, a.nav-link {
     color: var(--bg-primary);
 }
 
@@ -171,12 +174,12 @@ a.nav-link {
 
 .btn-primary {
     color: var(--bg-primary);
-    background-color: #e2a4e2;
-    border-color: #e2a4e2;
+    background-color: var(--bg-primary-light);
+    border-color: var(--bg-primary-light);
 }
 
 .btn-check:active+.btn-primary, .btn-check:checked+.btn-primary, .btn-primary.active, .btn-primary:active, .show>.btn-primary.dropdown-toggle, .btn-primary:hover, .btn-check:focus+.btn-primary, .btn-primary:focus {
-    color: #e2a4e2;
+    color: var(--bg-primary-light);
     background-color: var(--bg-primary);
     border-color: var(--bg-primary);
 }
@@ -201,7 +204,7 @@ li.nav-item {
     z-index: 3000;
     height: 100vh!important;
     width: 100%;
-    background-image: url(../img/viona.png);
+    background-image: url(../img/logo.png);
     background-position: center;
     background-size: 35%;
     background-repeat: no-repeat;
