@@ -91,7 +91,7 @@ body {
 }
 
 .text-primary, a.nav-link {
-    color: var(--bg-primary);
+    color: var(--bg-primary)!important;
 }
 
 .text-gold, .logo {
@@ -273,8 +273,8 @@ li.nav-item {
 }
 
 .avatar {
-    height: 150px;
-    width: 150px;
+    height: 75px;
+    width: 75px;
     object-fit: cover;
     object-position: top;
 }
@@ -338,6 +338,18 @@ li.nav-item {
     border-color: #b191cd!important;
     outline: 0;
     box-shadow: 0 0 0 0.25rem rgb(103 65 136 / 68%)!important;
+}
+
+.rounded-16 {
+    border-radius: 16px!important;
+}
+
+.rounded-32 {
+    border-radius: 32px!important;
+}
+
+.rounded-100 {
+    border-radius: 100px!important;
 }
 
 /* 
