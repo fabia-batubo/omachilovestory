@@ -288,7 +288,8 @@ li.nav-item {
     background-repeat: no-repeat;
     background-size: cover;
     background-position: calc(100vh - 120vh) calc(100vh - 70vh);
-    background-color: #edbfed;
+    /* background-position: top center; */
+    background-color: var(--bg-primary-light);
     background-blend-mode: screen;
 }
 
