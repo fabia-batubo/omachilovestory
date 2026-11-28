@@ -1,0 +1,20 @@
+<form id="uploadForm">
+<input type="file" name="photos[]" accept="image/*" multiple required>
+<button type="submit">Upload</button>
+</form>
+ 
+<script>
+$('#uploadForm').on('submit', function (e) {
+  e.preventDefault();
+  $.ajax({
+    url: 'upload.php',
+    type: 'POST',
+    data: new FormData(this),
+    processData: false,
+    contentType: false,
+    dataType: 'json',
+    success: r => alert(r.ok ? r.uploaded + ' photo(s) uploaded' : (r.errors && r.errors[0]) || r.error),
+    error: () => alert('Upload failed, please try again')
+  });
+});
+</script>
