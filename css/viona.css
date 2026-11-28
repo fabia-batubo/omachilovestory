@@ -3,6 +3,7 @@
     /* --bg-primary: #834e4c; */
     --bg-primary: #800020;
     --bg-primary-light: #ff9fb7;
+    --bg-primary-light-faded: #ff9fb735;
 }
 
 @keyframes example {
@@ -330,7 +331,7 @@ li.nav-item {
 
 .accordion-button:not(.collapsed) {
     color: #ffffff;
-    background-color: #674188;
+    background-color: var(--bg-primary);
     box-shadow: inset 0 -1px 0 rgba(0,0,0,.125);
 }
 
@@ -338,7 +339,8 @@ li.nav-item {
     z-index: 3!important;
     border-color: #b191cd!important;
     outline: 0;
-    box-shadow: 0 0 0 0.25rem rgb(103 65 136 / 68%)!important;
+    /* box-shadow: 0 0 0 0.25rem rgb(103 65 136 / 68%)!important; */
+    box-shadow: 0 0 0 0.25rem var(--bg-primary-ligh-faded)!important;
 }
 
 .rounded-16 {
@@ -351,6 +353,14 @@ li.nav-item {
 
 .rounded-100 {
     border-radius: 100px!important;
+}
+
+.fs-12px {
+    font-size: 12px!important;
+}
+
+li {
+    margin-bottom: .5rem!important;
 }
 
 /* 
