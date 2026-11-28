@@ -1,7 +1,7 @@
 
 // Set the date we're counting down to
-// var countDownDate = new Date("Nov 28, 2026 9:00:00").getTime();
-var countDownDate = new Date("Nov 28, 2026 4:00:00").getTime();
+var countDownDate = new Date("Nov 28, 2026 9:00:00").getTime();
+// var countDownDate = new Date("Nov 28, 2026 4:00:00").getTime();
 
 // Update the count down every 1 second
 var x = setInterval(function() {
